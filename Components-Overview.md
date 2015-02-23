@@ -1,0 +1,1 @@
+![How components interact with respect to stages of ETL process](http://atomashpolskiy.github.io/static/img/schema.png)
